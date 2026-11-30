@@ -1,18 +1,49 @@
-# React + Vite
+# Vivek Lagshetti — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive React portfolio for showcasing professional experience, selected projects, technical skills and education.
 
-Currently, two official plugins are available:
+## Stack
+- React + Vite
+- Tailwind CSS v4 (Vite plugin)
+- Lucide React icons
+- Custom responsive CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run locally
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Production build
+```bash
+npm run build
+npm run preview
+```
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Project structure
+```text
+src/
+  components/
+    Contact.jsx
+    Education.jsx
+    Experience.jsx
+    Footer.jsx
+    Hero.jsx
+    Navbar.jsx
+    Projects.jsx
+    SectionHeading.jsx
+    Skills.jsx
+  data/
+    portfolio.js
+  App.jsx
+  index.css
+  main.jsx
+```
 
-Note: This will impact Vite dev & build performances.
+## Update your details
+Edit `src/data/portfolio.js` to update profile details, experience, projects, skills or education. Project cards currently include only Prepwise and API Pulse.
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Notes
+- The contact action uses the visitor's email client (`mailto:`); it does not claim to submit messages to a backend.
+- No fabricated performance metrics, client counts, ratings or GitHub repository links are included.
+- Verify the dates, role descriptions and skill list before publishing if any of them have changed.
